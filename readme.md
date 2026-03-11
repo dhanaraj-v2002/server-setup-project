@@ -1,2 +1,2 @@
 # Server Setup Project
-This project is used for Production Server Setup.
+This project handles Docker based production setup.
